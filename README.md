@@ -1,11 +1,11 @@
 # Sistema de Gestión de Restaurante - POO Semana 5
 
-**Nombre Completo del Estudiante:** Mayerli Melania Granda Quispe
-**Asignatura:** Programación Orientada a Objetos
-**MSc:** Kevin Bolívar Lascano Sánchez  
-**Semestre:**  Nivel II
-**Paralelo:** F
-**Institución:** Universidad Estatal Amazónica
+* **Nombre Completo del Estudiante:** Mayerli Melania Granda Quispe
+* **Asignatura:** Programación Orientada a Objetos
+* **Docente:** MSc. Kevin Bolívar Lascano Sánchezz
+* **Semestre:** Nivel II
+* **Paralelo:** F
+* **Institución:** Universidad Estatal Amazónica
 
 ---
 
