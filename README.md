@@ -1,8 +1,11 @@
 # Sistema de Gestión de Restaurante - POO Semana 5
 
-**Nombre Completo del Estudiante:** Mayerli Melania Granda Quispe  
-**Asignatura:** Programación Orientada a Objetos  
-**Institución:** Universidad Estatal Amazónica  
+**Nombre Completo del Estudiante:** Mayerli Melania Granda Quispe
+**Asignatura:** Programación Orientada a Objetos
+**MSc:** Kevin Bolívar Lascano Sánchez  
+**Semestre:**  Nivel II
+**Paralelo:** F
+**Institución:** Universidad Estatal Amazónica
 
 ---
 
@@ -13,7 +16,7 @@ Este sistema modular en Python representa de forma básica la gestión interna d
 
 ## 2. Estructura del Proyecto
 El proyecto sigue rigurosamente la distribución modular sugerida:
-
+```text
 restaurante_app/
 ├── modelos/
 │   ├── __init__.py
@@ -23,7 +26,7 @@ restaurante_app/
 │   ├── __init__.py
 │   └── restaurante.py    # Servicio Restaurante (administración y métodos de recorrido)
 └── main.py               # Punto de entrada principal e integración de objetos
-
+```
 ---
 
 ## 3. Tipos de Datos Utilizados
